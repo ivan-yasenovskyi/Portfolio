@@ -1,1 +1,75 @@
 @import "tailwindcss";
+
+@theme {
+  --color-bg: #0a0a0b;
+  --color-bg-2: #101012;
+  --color-line: #1c1c20;
+  --color-line-2: #26262c;
+  --color-ink: #e7e7e3;
+  --color-ink-dim: #8a8a8f;
+  --color-ink-mute: #55555c;
+  --color-accent: #a3e635;
+
+  --font-sans: "Space Grotesk", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  --animate-blink: blink 1s steps(1) infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  cursor: none;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 56px 56px;
+  pointer-events: none;
+  z-index: 0;
+  mask-image: radial-gradient(ellipse at center, black 30%, transparent 80%);
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition:
+    opacity 700ms,
+    transform 700ms;
+}
+.reveal.in {
+  opacity: 1;
+  transform: none;
+}
+
+.spotlight {
+  background: radial-gradient(
+    400px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(163, 230, 53, 0.08),
+    transparent 60%
+  );
+}
+
+@media (pointer: coarse) {
+  body {
+    cursor: auto;
+  }
+}
