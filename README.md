@@ -2,7 +2,7 @@
 
 A fast, minimal developer portfolio built with React, Tailwind CSS v4, and Vite.
 
-![Portfolio Preview](https://ivan-yasenovskyi.github.io/preview.png)
+![Portfolio Preview]([https://ivan-yasenovskyi.github.io/preview.png](https://agent-6a03744c2fe0916a99579377--ivanyasenovskyi.netlify.app/#contact))
 
 ## ✨ Features
 
