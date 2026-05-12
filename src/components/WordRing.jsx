@@ -22,7 +22,6 @@ const WordRing = () => {
                  w-[720px] h-[720px] pointer-events-none z-0
                  hidden md:block"
     >
-      {/* Внешнее кольцо */}
       <Ring
         path="M 360,360 m -340,0 a 340,340 0 1,1 680,0 a 340,340 0 1,1 -680,0"
         id="c1"
@@ -33,7 +32,6 @@ const WordRing = () => {
         <tspan fill="#a3e635">CRAFT</tspan> • PERFORMANCE • ACCESSIBILITY •
       </Ring>
 
-      {/* Среднее кольцо */}
       <Ring
         path="M 360,360 m -260,0 a 260,260 0 1,1 520,0 a 260,260 0 1,1 -520,0"
         id="c2"
@@ -45,7 +43,6 @@ const WordRing = () => {
         →
       </Ring>
 
-      {/* Внутреннее кольцо */}
       <Ring
         path="M 360,360 m -180,0 a 180,180 0 1,1 360,0 a 180,180 0 1,1 -360,0"
         id="c3"
@@ -55,7 +52,6 @@ const WordRing = () => {
         01 · 02 · 03 · 04 · 05 · 06 · 07 · 08 · 09 · 10 · 11 · 12 · 13 ·
       </Ring>
 
-      {/* Центральная точка */}
       <div
         className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2
                    w-3 h-3 bg-accent rounded-full
